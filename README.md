@@ -2,7 +2,7 @@
 <h2 align="center">Senior Software Engineer at <a href="https://nebulab.com">Nebulab</a></h2>
 
 - 💼 I build e-commerce experiences, working across the stack with a focus on Shopify (themes, checkout and customer account extensions) and modern JavaScript
-- 🛠 Maintainer of [google-maps-react-markers](https://github.com/giorgiabosello/google-maps-react-markers)
+- 🛠 Maintainer of [google-maps-react-markers](https://github.com/giorgiabosello/google-maps-react-markers) · [docs and live demos](https://giorgiabosello.github.io/google-maps-react-markers/)
 - ⚙️ Working with **TypeScript, React, Next.js, Node, Rails, GraphQL, Liquid/Shopify**
 - 📄 More about me at [giorgiabosello.dev](https://giorgiabosello.dev)
 - 📫 Reach me at **giorgiabosellojs@gmail.com**
